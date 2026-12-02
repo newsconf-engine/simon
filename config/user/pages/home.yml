@@ -1,0 +1,115 @@
+categories:
+  - name: 'AI 入门｜零基础第一课'
+    icon: 'fas fa-robot'
+    sites:
+      # 备用入口（简体中文目录）：https://github.com/microsoft/AI-For-Beginners/blob/main/translations/zh-CN/README.md
+      - name: '微软 AI 中文第一课'
+        url: 'https://github.com/microsoft/AI-For-Beginners/blob/main/translations/zh-CN/lessons/1-Intro/README.md'
+        icon: 'fab fa-github'
+        description: '读中文导学，用日常例子分清规则方法和机器学习。'
+      # 中文配套教材：https://hml.boyuai.com/
+      - name: '张伟楠《机器学习简介 I》｜中文视频'
+        url: 'https://www.bilibili.com/video/BV1L5S2Y9ESV/'
+        icon: 'fas fa-play-circle'
+        description: '跟着中文第一讲，看看预测与分类能解决什么问题。'
+
+  - name: 'AI 入门｜动手与进阶'
+    icon: 'fas fa-code'
+    sites:
+      - name: 'Datawhale《聪明办法学 Python》'
+        url: 'https://github.com/datawhalechina/learn-python-the-smart-way-v2/blob/main/docs/index.md'
+        icon: 'fab fa-python'
+        description: '运行第一个示例，再修改变量并观察程序输出的变化。'
+      # 作者仓库：https://github.com/Lordog/dive-into-llms
+      - name: '张倬胜《动手学大模型》｜需 Python 基础'
+        url: 'https://sjtullm.gitbook.io/dive-into-llms'
+        icon: 'fas fa-book'
+        description: '打开中文微调教程，对照脚本找出训练数据和模型输出。'
+
+  - name: '工科数学｜高数·基础期末'
+    icon: 'fas fa-calculator'
+    sites:
+      - name: '宋浩《高等数学》全程教学 2.0'
+        url: 'https://www.bilibili.com/video/BV1CAxaeHEeH/'
+        icon: 'fas fa-play-circle'
+        description: '按薄弱章节回看极限、导数和积分的基本方法。'
+      # 上册定积分分部积分法：https://www.bilibili.com/video/BV1h5BZBkE3q/
+      # 下册逐题讲解合集：https://www.bilibili.com/video/BV1xE55zqE7B/
+      - name: '宋浩期末典型题逐题讲解｜上册'
+        url: 'https://www.bilibili.com/video/BV1kmBRBpENj/'
+        icon: 'fas fa-play-circle'
+        description: '从求极限开始，先暂停独立做题，再逐步核对解法。'
+
+  - name: '工科数学｜高数·考研专题'
+    icon: 'fas fa-pen'
+    sites:
+      - name: '《考研高等数学选讲》极限公开样章'
+        url: 'https://www.tup.tsinghua.edu.cn/upload/books/yz/056684-01.pdf'
+        icon: 'fas fa-file-pdf'
+        description: '对照极限题的推导步骤，判断泰勒展开应保留到哪一阶。'
+      - name: '武忠祥《高等数学·17 堂课》｜付费'
+        url: 'https://kaoyan.icourse163.org/course/terms/1476687446.htm'
+        icon: 'fas fa-play-circle'
+        description: '已有课程权限时，按错题选看极限或积分的计算专题。'
+
+  - name: '工科数学｜高数·竞赛拔高'
+    icon: 'fas fa-trophy'
+    sites:
+      - name: '全国大学生数学竞赛｜非数学类初赛题与解析'
+        url: 'https://www.cmathc.org.cn/csst/'
+        icon: 'fas fa-file-alt'
+        description: '按参赛组别选一道初赛题，独立作答后对照解析。'
+      - name: '多元积分竞赛选讲｜学习权限待核实'
+        url: 'https://higher.smartedu.cn/course/6977efb295df98bb2792820a'
+        icon: 'fas fa-play-circle'
+        description: '选看重积分或曲面积分，梳理积分区域与边界条件。'
+
+  - name: '工科数学｜线性代数'
+    icon: 'fas fa-th'
+    sites:
+      - name: 'MIT 18.06 社区中文笔记｜先读这里'
+        url: 'https://github.com/apachecn/mit-18.06-linalg-notes'
+        icon: 'fab fa-github'
+        description: '先用中文读懂方程组的几何意义，再手算一次消元。'
+      - name: 'Gilbert Strang 线性代数｜英文原课'
+        url: 'https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/video_galleries/video-lectures/'
+        icon: 'fas fa-play-circle'
+        description: '对照同讲中文笔记看板书，理解投影与最小二乘的关系。'
+
+  - name: '工科数学｜概率论与数理统计'
+    icon: 'fas fa-chart-bar'
+    sites:
+      - name: '宋浩概率统计期末 60 题｜逐题讲解'
+        url: 'https://www.bilibili.com/video/BV1tpkMYEE4e/'
+        icon: 'fas fa-play-circle'
+        description: '从条件概率题入手，逐步核对事件关系和列式依据。'
+      - name: '浙大概率统计习题与案例｜学习权限待核实'
+        url: 'https://www.icourse163.org/course/ZJU-1001640007'
+        icon: 'fas fa-graduation-cap'
+        description: '用分布函数和数字特征的习题复习解题方法与易错点。'
+
+  - name: 'AI × 微电子｜AI 辅助 EDA'
+    icon: 'fas fa-microchip'
+    sites:
+      - name: '量子位解读 AlphaChip｜中文图解'
+        url: 'https://www.qbitai.com/2024/09/195826.html'
+        icon: 'fas fa-newspaper'
+        description: '跟着布局示意图，看懂算法怎样为电路模块选择位置。'
+      - name: 'Circuit Training｜开源布局案例'
+        url: 'https://github.com/google-research/circuit_training'
+        icon: 'fab fa-github'
+        description: '网表记录模块连接，布局图显示各模块最终放在哪里。'
+
+  - name: 'AI × 微电子｜机器学习与器件建模'
+    icon: 'fas fa-chart-line'
+    sites:
+      - name: '复旦团队讲神经网络器件建模｜中文'
+        url: 'https://fit.fudan.edu.cn/Data/View/4614'
+        icon: 'fas fa-university'
+        description: '看神经网络怎样描述晶体管特性，再用于电路仿真。'
+      - name: '上海交大 MESD｜MOSFET 数据案例'
+        url: 'https://github.com/SJTU-YONGFU-RESEARCH-GRP/MESD-MOSFET-Electrical-Simulation-Dataset'
+        icon: 'fas fa-database'
+        description: '先看栅压与漏电流的曲线，再想怎样检验模型预测。'
+
+# 专业先修参考（ic-guide，社区维护）：https://github.com/Crys-Chen/ic-guide
